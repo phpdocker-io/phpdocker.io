@@ -77,6 +77,75 @@
     pointer-events: none;
   }
 
+  /* retirement-notice: site-wide shutdown banner above the header */
+  .retirement-notice {
+    background: #0a1220;
+    border-bottom: 1px solid #1c3050;
+  }
+
+  .retirement-notice__container {
+    box-sizing: border-box;
+    max-width: 1472px;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+
+  .retirement-notice__panel {
+    display: grid;
+    grid-template-columns: minmax(12rem, 17rem) minmax(0, 42rem);
+    gap: 1.5rem;
+    align-items: start;
+    border-left: 3px solid #f59e0b;
+    padding-left: 1rem;
+    background: radial-gradient(circle at 0 0, rgba(245, 158, 11, .1), transparent 30rem);
+  }
+
+  .retirement-notice__eyebrow {
+    margin: 0 0 .25rem;
+    color: #f59e0b;
+    font-family: 'Syne', sans-serif;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .retirement-notice__title {
+    margin: 0;
+    color: #e2e8f0;
+    font-family: 'Syne', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .retirement-notice__copy {
+    min-width: 0;
+    color: #e2e8f0;
+    font-size: .875rem;
+    line-height: 1.5;
+  }
+
+  .retirement-notice__copy p {
+    margin: 0;
+  }
+
+  .retirement-notice__copy p + p {
+    margin-top: .375rem;
+  }
+
+  .retirement-notice__copy time {
+    color: #f59e0b;
+    font-weight: 700;
+  }
+
+  @media (max-width: 639px) {
+    .retirement-notice__panel {
+      grid-template-columns: minmax(0, 1fr);
+      gap: .625rem;
+    }
+  }
+
   /* form inputs / selects */
   .form-input,
   .form-select {

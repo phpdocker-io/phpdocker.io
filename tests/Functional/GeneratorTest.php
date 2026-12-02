@@ -67,6 +67,7 @@ class GeneratorTest extends WebTestCase
         $this->client->request(method: 'GET', uri: '/');
 
         self::assertResponseIsSuccessful();
+        self::assertSelectorTextContains('#retirement-notice', 'January 7th, 2027');
     }
 
     #[Test]
