@@ -1,9 +1,17 @@
+> [!IMPORTANT]
+> **PHPDocker.io is retiring.** On **January 7th, 2027**, after more than a decade, the hosted
+> generator at [phpdocker.io](https://phpdocker.io) will shut down permanently.
+>
+> Thank you for every project you generated, every bug you reported, and every pull request you
+> sent. It has been a privilege. The code remains available under the Apache 2.0 license for anyone
+> who wants to carry it forward.
+
 PHPDocker.io
 ============
 
 PHPDocker.io is a web-based generator for Docker environments tailored for PHP applications. This repository contains both the website and the generator core, open-sourced under the Apache 2.0 license.
 
-Visit us at [phpdocker.io](https://phpdocker.io).
+Visit us at [phpdocker.io](https://phpdocker.io) until January 7th, 2027.
 
 Tech Stack
 ----------
